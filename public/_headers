@@ -17,6 +17,7 @@
 # third-party scripts that change without notice, so an allowlist would break
 # tracking or the contact form silently. frame-ancestors only stops clickjacking.
 /*
+  ! Access-Control-Allow-Origin
   X-Content-Type-Options: nosniff
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Frame-Options: SAMEORIGIN
