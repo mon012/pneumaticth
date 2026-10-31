@@ -77,6 +77,66 @@
       }
     ]
   },
+  "/images/articles/pneumatic-circuit-card.webp": {
+    "width": 750,
+    "height": 500,
+    "variants": [
+      {
+        "url": "/images/articles/pneumatic-circuit-card-320w.webp",
+        "width": 320
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-card-480w.webp",
+        "width": 480
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-card-640w.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-card.webp",
+        "width": 750
+      }
+    ]
+  },
+  "/images/articles/pneumatic-circuit.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "url": "/images/articles/pneumatic-circuit-320w.webp",
+        "width": 320
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-480w.webp",
+        "width": 480
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-640w.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-720w.webp",
+        "width": 720
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-800w.webp",
+        "width": 800
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-1024w.webp",
+        "width": 1024
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit-1280w.webp",
+        "width": 1280
+      },
+      {
+        "url": "/images/articles/pneumatic-circuit.webp",
+        "width": 1600
+      }
+    ]
+  },
   "/images/articles/pneumatic-cylinder-card.webp": {
     "width": 750,
     "height": 500,
@@ -133,6 +193,66 @@
       },
       {
         "url": "/images/articles/pneumatic-cylinder.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/articles/pneumatic-symbols-card.webp": {
+    "width": 750,
+    "height": 500,
+    "variants": [
+      {
+        "url": "/images/articles/pneumatic-symbols-card-320w.webp",
+        "width": 320
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-card-480w.webp",
+        "width": 480
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-card-640w.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-card.webp",
+        "width": 750
+      }
+    ]
+  },
+  "/images/articles/pneumatic-symbols.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "url": "/images/articles/pneumatic-symbols-320w.webp",
+        "width": 320
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-480w.webp",
+        "width": 480
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-640w.webp",
+        "width": 640
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-720w.webp",
+        "width": 720
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-800w.webp",
+        "width": 800
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-1024w.webp",
+        "width": 1024
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols-1280w.webp",
+        "width": 1280
+      },
+      {
+        "url": "/images/articles/pneumatic-symbols.webp",
         "width": 1600
       }
     ]
