@@ -673,3 +673,9 @@ img{display:block;max-width:100%;height:auto}
 .pcirc-status{flex-basis:100%;margin:0;font-size:.9rem;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.pd .vb,.pd .ln,.pd .ch{transition:none}}
 /* pd:end */
+
+/* Guide links to articles from product landing and home */
+.product-landing .product-guides{grid-column:1;margin:1.25rem 0 0;color:var(--muted);line-height:1.8}
+.product-guides a,.home .home-guides a{color:var(--brand);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.home .home-guides{margin:2rem 0 0;text-align:center;color:var(--muted);line-height:1.8}
+@media(max-width:860px){.product-landing .product-guides{margin:0 0 2rem}}
